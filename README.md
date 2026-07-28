@@ -206,7 +206,7 @@ This yields a smooth parametric path that honors the drawn points while reducing
 - Testing polynomial regression and spline behavior on user-provided shapes
 - Visual experiments with curve smoothing vs exact fit
 
-## How to extend
+## Future Plans
 
 Potential extensions include:
 
@@ -215,7 +215,3 @@ Potential extensions include:
 - dynamic smoothing control for the spline mode
 - exporting parametric expressions to symbolic form
 - adding noise filtering and outlier rejection
-
-## License
-
-Use this repository as a starting point for interactive curve-fitting projects in MATLAB. No license is defined in this repository, so please add one if you intend to publish or share it.
